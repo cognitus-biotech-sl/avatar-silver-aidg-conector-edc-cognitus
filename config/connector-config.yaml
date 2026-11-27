@@ -1,12 +1,12 @@
-namespace: datalife
+namespace: 488ee9985a54e5c1b4dbe64bea70d30a44f5c8f8c1d04756e8d684bcb7dfbc0e528cbc25694a9411310efd8e7e378f5e0476d3a646c8fe07da3aa8c7101c8f82
 tls:
   useLetsEncrypt: true
   email: "your-email@example.com"
 connector:
-  name: your-institution-name
-  logo: "https://example.com/logo.svg"
-  address: "<institution>-ds-connector-1.your-domain.es"
+  name: e744c3a6c25556be785f13cdff5950d80c85bf42d26f407ac16ef3605b5c03858933a165a2357da0f25e38ed41a020768aba30bfd9c8712c1a11e3b058cb3111
+  logo: "https://i.ibb.co/HDbvR2LC/LOGO-COGNITUS-SIMBOLO.png"
+  address: "cognitus-ds-connector-1.cognitus-biotech.com"
   password: "#YourVerySecurePassword#"
 keycloak:
-  address: "<institution>-ds-connector-1-kc.your-domain.es"
+  address: "cognitus-ds-connector-1-kc.cognitus-biotech.com"
   adminPassword: "#YourVerySecurePassword#"

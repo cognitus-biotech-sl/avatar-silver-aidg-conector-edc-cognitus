@@ -1,0 +1,24 @@
+dependencies:
+- name: controlplane
+  repository: file://./charts/controlplane
+  version: 0.1.0
+- name: dataplane
+  repository: file://./charts/dataplane
+  version: 0.1.0
+- name: identityhub
+  repository: file://./charts/identityhub
+  version: 0.1.0
+- name: participant-portal
+  repository: file://./charts/participant-portal
+  version: 0.1.0
+- name: postgresql
+  repository: file://./charts/postgresql
+  version: 0.1.0
+- name: vault
+  repository: https://helm.releases.hashicorp.com
+  version: 0.30.0
+- name: oauth2-proxy
+  repository: https://oauth2-proxy.github.io/manifests
+  version: 10.1.1
+digest: sha256:08211b57b619b8d9f1f27418d69f4bc58d21bc6f116d5b9723e7df1528fad6cb
+generated: "2026-03-04T12:19:48.48389813Z"

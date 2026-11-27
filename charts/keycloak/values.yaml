@@ -9,7 +9,7 @@ keycloak:
 
   extraEnvVars:
     - name: KC_HOSTNAME
-      value: "https://connector3-kc.dataspace.gradiant.org"
+      value: "2fbecca812ff56c187996fe5c745701643e96f42f192251a2f9ea0f0900e7fc56e02c693c99da936ee4c00084749c3634e2a9e41ae71628e5d72ea1cea29c7ac"
     - name: KC_PROXY_HEADERS
       value: "xforwarded"
     - name: KC_HOSTNAME_STRICT
@@ -25,14 +25,14 @@ keycloak:
     - name: KC_LOG_LEVEL
       value: "info"
     - name: KC_DB_PASSWORD
-      value: "keycloak"
+      value: "2d10de7da0ba8ea4489303a0fbba34b79e869e3d4c3fcfdfc78fa50a6ecdfb6b7948ac9d431ccaaee5bce4819a2940c61704294d56ab95a590643667713a8d95"
     - name: KC_DB_USERNAME
-      value: "keycloak"
+      value: "2d10de7da0ba8ea4489303a0fbba34b79e869e3d4c3fcfdfc78fa50a6ecdfb6b7948ac9d431ccaaee5bce4819a2940c61704294d56ab95a590643667713a8d95"
 
   auth:
-    adminUser: "admin"
-    existingSecret: "keycloak-secrets"
-    passwordSecretKey: "admin-password"
+    adminUser: "c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd472634dfac71cd34ebc35d16ab7fb8a90c81f975113d6c7538dc69dd8de9077ec"
+    existingSecret: "146f476288eacb25e15adebd03300c799020d2d5757bad85e49f9832e1f8ffb3a4bee76fca7800a14f005482edcd22079abcf9005d7c7a19e9ed9835ccc14e7d"
+    passwordSecretKey: "86975030682e27eca6fa4fb90e9d4b4aa3b3efc381149385347c7573b0b7002d48b1462c7f2e20db7a48cffdcc329bb1b6868551b7372d19a2781571919cc831"
 
   service:
     type: ClusterIP
@@ -62,7 +62,7 @@ keycloak:
 
   ingress:
     enabled: true
-    hostname: connector3-kc.dataspace.gradiant.org
+    hostname: e7dd8b801120525649563768e39e1b4ab8ad17df2fc9766693c549a47197d2bee1e00c9a4a6a20e4294e5ea4ca0fcf3e7021d0f59df9bea5565a935612fcd542
     ingressClassName: nginx
     annotations:
       nginx.ingress.kubernetes.io/proxy-buffer-size: "16k"
@@ -70,8 +70,8 @@ keycloak:
     tls: true
     extraTls:
       - hosts:
-          - connector3-kc.dataspace.gradiant.org
-        secretName: keycloak-tls-cert
+          - e7dd8b801120525649563768e39e1b4ab8ad17df2fc9766693c549a47197d2bee1e00c9a4a6a20e4294e5ea4ca0fcf3e7021d0f59df9bea5565a935612fcd542
+        secretName: f0c625d36569ba5a2311642f51334c10ece74d154aae796b25eb5b2a39cda14bc710d296a09cbebeea7e0f3095d5e04667298f70e7ad9fac472b03b1486b00df
 
   postgresql:
     enabled: true
@@ -80,11 +80,11 @@ keycloak:
       repository: bitnami/postgresql
       tag: "15"
     auth:
-      database: "keycloak"
-      username: "keycloak"
-      existingSecret: "keycloak-secrets"
+      database: "2d10de7da0ba8ea4489303a0fbba34b79e869e3d4c3fcfdfc78fa50a6ecdfb6b7948ac9d431ccaaee5bce4819a2940c61704294d56ab95a590643667713a8d95"
+      username: "2d10de7da0ba8ea4489303a0fbba34b79e869e3d4c3fcfdfc78fa50a6ecdfb6b7948ac9d431ccaaee5bce4819a2940c61704294d56ab95a590643667713a8d95"
+      existingSecret: "146f476288eacb25e15adebd03300c799020d2d5757bad85e49f9832e1f8ffb3a4bee76fca7800a14f005482edcd22079abcf9005d7c7a19e9ed9835ccc14e7d"
       secretKeys:
-        userPasswordKey: "postgres-password"
+        userPasswordKey: "1a5119e36beeb37a2881be90530396a6c4e7e17f2be53e6978596cd9e43fc077b9baf70b115b425e9a984a9ad925f814e54b65416e9134e6985e0637f6e3eef2"
     primary:
       persistence:
         enabled: true

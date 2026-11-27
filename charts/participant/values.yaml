@@ -1,49 +1,49 @@
 global:
   postgres:
     db:
-      url: jdbc:postgresql://blackmesa-postgresql:5432/blackmesa
-      name: blackmesa
-      user: blackmesa
-      password: blackmesa
+      url: b0420ea65118770cdcbf20e77152a37bc42b8c074d5ce14e4e7bc9c7df882d36a678a08436b6d4fcc279c87987262697676062655b954b1986325cdb65f244d2
+      name: e744c3a6c25556be785f13cdff5950d80c85bf42d26f407ac16ef3605b5c03858933a165a2357da0f25e38ed41a020768aba30bfd9c8712c1a11e3b058cb3111
+      user: e744c3a6c25556be785f13cdff5950d80c85bf42d26f407ac16ef3605b5c03858933a165a2357da0f25e38ed41a020768aba30bfd9c8712c1a11e3b058cb3111
+      password: e744c3a6c25556be785f13cdff5950d80c85bf42d26f407ac16ef3605b5c03858933a165a2357da0f25e38ed41a020768aba30bfd9c8712c1a11e3b058cb3111
   vault:
-    url: http://blackmesa-vault:8200
+    url: 5043ac4bcb0530bd5492577da425aef62b9e89289abea1493759cef00f0daf39b8991180a8f1cfa6c92a7d81e04b680c4dd5c7e8c14cdfd207a4c6e0cba01477
 
 controlplane:
 
   configMap:
-    hostname: "connector3.dataspace.blackmesa.org"
-    iamIssuerId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    managementAuthDacKeyUrl: "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/certs"
-    managementAuthKey: "YmxhY2ttZXNhLXBhc3N3b3Jk"
-    catalogAuthDacKeyUrl: "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/certs"
-    catalogAuthKey: "YmxhY2ttZXNhLXBhc3N3b3Jk"
-    participantAuthDacKeyUrl: "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/certs"
-    participantAuthKey: "YmxhY2ttZXNhLXBhc3N3b3Jk"
-    iamStsPrivateKeyAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    iamStsPublicKeyId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    participantId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    iamStsOauthClientSecretAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did-sts-client-secret"
-    iamStsOauthClientId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
+    hostname: "cognitus-ds-connector-1.cognitus-biotech.com"
+    iamIssuerId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    managementAuthDacKeyUrl: "6073293043586e4209db3d6ace368fb243d3c131f91c089fed77e651861b34458fae6e368caae3e5c0a8db40d1f7b68565ee168814f4e841b4275496fb9742f3"
+    managementAuthKey: "a969f81ea936ac76f014c36f7e934fd02275aac904bd94ff2e98668a37f1b77b71797dfce69a5146a84f9a4f5372fd2ca70f15f1ef53d395bbaebd373e135f48"
+    catalogAuthDacKeyUrl: "6073293043586e4209db3d6ace368fb243d3c131f91c089fed77e651861b34458fae6e368caae3e5c0a8db40d1f7b68565ee168814f4e841b4275496fb9742f3"
+    catalogAuthKey: "a969f81ea936ac76f014c36f7e934fd02275aac904bd94ff2e98668a37f1b77b71797dfce69a5146a84f9a4f5372fd2ca70f15f1ef53d395bbaebd373e135f48"
+    participantAuthDacKeyUrl: "6073293043586e4209db3d6ace368fb243d3c131f91c089fed77e651861b34458fae6e368caae3e5c0a8db40d1f7b68565ee168814f4e841b4275496fb9742f3"
+    participantAuthKey: "a969f81ea936ac76f014c36f7e934fd02275aac904bd94ff2e98668a37f1b77b71797dfce69a5146a84f9a4f5372fd2ca70f15f1ef53d395bbaebd373e135f48"
+    iamStsPrivateKeyAlias: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    iamStsPublicKeyId: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    participantId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    iamStsOauthClientSecretAlias: "a98f2f961c17a1bbb7f673ed8659ea699291ca45facf49678e76bc5e338d8ca0c479fc6f32cbfa4b4785bdd4795eb8eae850b07cae9d68ced3c6e67147112b26"
+    iamStsOauthClientId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
     iamAuthorityId: "did:web:demostrador-datalife.srv.cesga.es:dataspace-issuer:did-publisher"
-    dspCallbackAddress: "https://connector3.dataspace.blackmesa.org/controlplane/dsp/api/dsp"
-    iamStsOauthTokenUrl: "http://blackmesa-identityhub:9292/api/sts/token"
+    dspCallbackAddress: "https://cognitus-ds-connector-1.cognitus-biotech.com/controlplane/dsp/api/dsp"
+    iamStsOauthTokenUrl: "97fb0b5bb79bf66f4eccc6238ba51a07ab5a58a2db3795692a80b13424ec73c890568359e51b36fefd72da8a35df8da07d2b429b9ca2e80982c05af55857da5a"
     edcParisPublicBaseurl: "https://demostrador-datalife.srv.cesga.es/participant-information-service/participant-public/api/participant-public"
-    edcControlEndpoint: "http://blackmesa-controlplane:9191/api/control"
+    edcControlEndpoint: "http://cognitus-biotech-controlplane:9191/api/control"
     edcUseCaseApiUrl: "https://demostrador-datalife.srv.cesga.es/participant-information-service/use-case/api/use-case"
 
   deployment:
     initContainers:
       dependencies:
         - name: "Postgres"
-          host: "blackmesa-postgresql"
+          host: "cognitus-biotech-postgresql"
           port: 5432
         - name: "Identityhub"
-          host: "blackmesa-identityhub"
+          host: "cognitus-biotech-identityhub"
           port: "8182"
 
   ingress:
-    host: connector3.dataspace.blackmesa.org
-    tlsSecretName: blackmesa-tls-cert
+    host: cognitus-ds-connector-1.cognitus-biotech.com
+    tlsSecretName: cfd7ffa44889b44f53a894d88b11996a3805d6e96e76d16c1f5b57a34a0fa40c76df7d0639cf0bf1d5f6928b23e223fa39c93b69e88fb5a8ae5d91090850fba7
     annotations:
       kubernetes.io/ingress.class: nginx
       cert-manager.io/cluster-issuer: "letsencrypt"
@@ -53,56 +53,56 @@ controlplane:
       - path: /controlplane/management(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-controlplane
+          serviceName: cognitus-biotech-controlplane
           servicePort: 8181
       - path: /controlplane/participant(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-controlplane
+          serviceName: cognitus-biotech-controlplane
           servicePort: 8081
       - path: /controlplane/version(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-controlplane
+          serviceName: cognitus-biotech-controlplane
           servicePort: 7171
       - path: /controlplane/dsp(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-controlplane
+          serviceName: cognitus-biotech-controlplane
           servicePort: 8282
       - path: /controlplane/catalog(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-controlplane
+          serviceName: cognitus-biotech-controlplane
           servicePort: 17171
 
 dataplane:
 
   configMap:
-    hostname: "connector3.dataspace.blackmesa.org"
-    transferProxyTokenVerifierPublicKeyAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    transferProxyTokenSignerPrivateKeyAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    dpfSelectorUrl: "http://blackmesa-controlplane:9191/api/control/v1/dataplanes"
-    participantId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    iamStsOauthClientSecretAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did-sts-client-secret"
-    iamStsOauthClientId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    iamStsOauthTokenUrl: "https://connector3.dataspace.blackmesa.org/identityhub/sts/api/sts/token"
-    edcDataplaneApiPublicBaseurl: "https://connector3.dataspace.blackmesa.org/dataplane/public/api/public"
-    edcControlEndpoint: "http://blackmesa-dataplane:9191/api/control"
+    hostname: "cognitus-ds-connector-1.cognitus-biotech.com"
+    transferProxyTokenVerifierPublicKeyAlias: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    transferProxyTokenSignerPrivateKeyAlias: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    dpfSelectorUrl: "http://cognitus-biotech-controlplane:9191/api/control/v1/dataplanes"
+    participantId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    iamStsOauthClientSecretAlias: "a98f2f961c17a1bbb7f673ed8659ea699291ca45facf49678e76bc5e338d8ca0c479fc6f32cbfa4b4785bdd4795eb8eae850b07cae9d68ced3c6e67147112b26"
+    iamStsOauthClientId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    iamStsOauthTokenUrl: "e463e5db621872279be5b2d053af10fb38cbe0a97a101e3d1c0e759c449dc60e13aa6c42ef3bfa7f1ce45eed94478875698053d515a848c0e33152778f2553cb"
+    edcDataplaneApiPublicBaseurl: "https://cognitus-ds-connector-1.cognitus-biotech.com/dataplane/public/api/public"
+    edcControlEndpoint: "http://cognitus-biotech-dataplane:9191/api/control"
 
   deployment:
     initContainers:
       dependencies:
         - name: "Postgres"
-          host: "blackmesa-postgresql"
+          host: "cognitus-biotech-postgresql"
           port: 5432
         - name: "Controlplane"
-          host: "blackmesa-controlplane"
+          host: "cognitus-biotech-controlplane"
           port: 9191
 
   ingress:
-    host: connector3.dataspace.blackmesa.org
-    tlsSecretName: blackmesa-tls-cert
+    host: cognitus-ds-connector-1.cognitus-biotech.com
+    tlsSecretName: cfd7ffa44889b44f53a894d88b11996a3805d6e96e76d16c1f5b57a34a0fa40c76df7d0639cf0bf1d5f6928b23e223fa39c93b69e88fb5a8ae5d91090850fba7
     annotations:
       kubernetes.io/ingress.class: nginx
       cert-manager.io/cluster-issuer: "letsencrypt"
@@ -112,27 +112,27 @@ dataplane:
       - path: /dataplane/public(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-dataplane
+          serviceName: cognitus-biotech-dataplane
           servicePort: 8185
 
 identityhub:
   configMap:
-    hostname: "connector3.dataspace.blackmesa.org"
-    iamStsPrivateKeyAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    iamStsPublicKeyId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    ihIamId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    ihApiSuperuserKey: "c3VwZXItdXNlcg==.c3VwZXItYmxhY2ttZXNhLWtleQ=="
+    hostname: "cognitus-ds-connector-1.cognitus-biotech.com"
+    iamStsPrivateKeyAlias: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    iamStsPublicKeyId: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    ihIamId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    ihApiSuperuserKey: "0a5eca9f1fcdb9323a2270dae97f588dae5f068c1adfe9f312477dec0307ba717c0d3fd21f69e160bf09b495c631df38f1d81b198b88bb875eef0e22b5cbf251"
 
   deployment:
     initContainers:
       dependencies:
         - name: "Postgres"
-          host: "blackmesa-postgresql"
+          host: "cognitus-biotech-postgresql"
           port: 5432
 
   ingress:
-    host: connector3.dataspace.blackmesa.org
-    tlsSecretName: blackmesa-tls-cert
+    host: cognitus-ds-connector-1.cognitus-biotech.com
+    tlsSecretName: cfd7ffa44889b44f53a894d88b11996a3805d6e96e76d16c1f5b57a34a0fa40c76df7d0639cf0bf1d5f6928b23e223fa39c93b69e88fb5a8ae5d91090850fba7
     annotations:
       kubernetes.io/ingress.class: nginx
       cert-manager.io/cluster-issuer: "letsencrypt"
@@ -142,27 +142,27 @@ identityhub:
       - path: /identityhub/version(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-identityhub
+          serviceName: cognitus-biotech-identityhub
           servicePort: 7171
       - path: /identityhub/credentials(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-identityhub
+          serviceName: cognitus-biotech-identityhub
           servicePort: 13131
       - path: /identityhub/identity(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-identityhub
+          serviceName: cognitus-biotech-identityhub
           servicePort: 15151
 
   ingressDid:
-    host: connector3.dataspace.blackmesa.org
-    tlsSecretName: blackmesa-tls-cert
+    host: cognitus-ds-connector-1.cognitus-biotech.com
+    tlsSecretName: cfd7ffa44889b44f53a894d88b11996a3805d6e96e76d16c1f5b57a34a0fa40c76df7d0639cf0bf1d5f6928b23e223fa39c93b69e88fb5a8ae5d91090850fba7
     paths:
       - path: /identityhub/did(/|$)(.*)
         pathType: ImplementationSpecific
         backend:
-          serviceName: blackmesa-identityhub
+          serviceName: cognitus-biotech-identityhub
           servicePort: 10100
 
 vault:
@@ -191,7 +191,7 @@ vault:
             tls_disable = 1
           }
           storage "raft" {
-            path = "/vault/data"
+            path = "6360091894027b05a83f6dafb508ba4e467071ed474116a07b78bfb2918474e4d1f53c68c548e24ab55582aaf893d6663e441457445f5cc4025a07836664452a"
           }
     dataStorage:
       enabled: true
@@ -203,21 +203,21 @@ vault:
       type: ClusterIP
       port: 8200
       targetPort: 8200
-      name: blackmesa-vault-ui
+      name: cognitus-biotech-vault-ui
 
 oauth2-proxy:
   enable: true
   config:
-    clientID: "blackmesa-proxy"
-    clientSecret: "8r5itDLe3aAqHUULPPpFuwIxT1hCvwiF"
+    clientID: "a287bee17b2b978b7ab75a49cc83ee3d180b9cf7b7932cd6d941644f671603619f2086d588c8c542c1ec1afcd60b248c3591b8411e1bbcef6e32889f3c798ef6"
+    clientSecret: "169f46fed864b332885c02d5e12eec361f5f16a550cd97d021d3aa4c53b68a6b83011a35107861b93cf0505bd068f4fc731ecd3db4002520212621498179c545"
     configFile: |
       http_address = "0.0.0.0:4180"
       pass_authorization_header = true
       custom_templates_dir = "/templates"
       
       whitelist_domains = [ 
-        "connector3.dataspace.blackmesa.org", 
-        "connector3-kc.dataspace.blackmesa.org"
+        "cognitus-ds-connector-1.cognitus-biotech.com", 
+        "cognitus-ds-connector-1-kc.cognitus-biotech.com"
       ]
       
       email_domains = [ "*" ]
@@ -225,31 +225,31 @@ oauth2-proxy:
       cookie_expire  = "8h"
       
       provider = "keycloak-oidc"
-      oidc_issuer_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace"
+      oidc_issuer_url = "a91321b665ed6a610b707e90b6d5f533105e9e6db702dc08fb38eb1f65d25d039250ab0ba02ed4ffb9837ca616c3b2d02f95bee08ad877133c38d3a8803b8ca7"
       
-      login_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/auth"
-      redeem_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/token"
-      oidc_jwks_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/certs"
-      validate_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/userinfo"
+      login_url = "073dfd89869ecb87c53aeb9dc4c616fba11f365d4c699f57cbe40e5c63626e223e7af11392a808340bcbdd227dae643f752f0a5cafa6bf450324ad16eda2c588"
+      redeem_url = "22ca3f88e32775f98355899ea4a39dc4ec33ffe6f4fda51ce06172af748e35046cd7322708094c39d9ad9534fec293483ef147b2e10c145c4e1370642121d301"
+      oidc_jwks_url = "6073293043586e4209db3d6ace368fb243d3c131f91c089fed77e651861b34458fae6e368caae3e5c0a8db40d1f7b68565ee168814f4e841b4275496fb9742f3"
+      validate_url = "659f4fa9dfac6ea9dcac758eb764cddf28ef7e0f4a5f8361d81a4b444936e235c40b4493fbb8fc205cb89231f8def7ef2a2057960b6277220e6f55c9d2adb01d"
       skip_oidc_discovery = true
       
-      backend_logout_url = "https://connector3-kc.dataspace.blackmesa.org/realms/dataspace/protocol/openid-connect/logout?id_token_hint={id_token}"
-      redirect_url = "https://connector3.dataspace.blackmesa.org/oauth2/callback"
+      backend_logout_url = "c3fba34d036b646994400e1b1149e2bff5d6fed69e9f3c116752c79e8248578a45aee0813a0ab3af2791e549433d18ef4d087d18725bca7b0e72699a425ba51d"
+      redirect_url = "390399a8b1b7ec38b041e52d688b39bec43a05ddf52aee96c4f5bb54bff45f22120604eaa48f0eacb3a6460e745e809f9c11ef68ac14b8e63213e0bd99d139e8"
       
-      allowed_groups = [ "/blackmesa-group" ]
+      allowed_groups = [ "fe67687c150e571171245b1f09c02db5b9ba9cbf2e1a8b5170796dea4cf5f18dd64cdbcd282e1548fb14f8bda6f9d9094b7730ca8856e533268879987fbd4df0" ]
       skip_provider_button = true
       
       upstreams = [
-        "http://blackmesa-participant-portal-service:80/",
-        "http://blackmesa-controlplane:8181/api/management/",
-        "http://blackmesa-controlplane:17171/api/catalog/",
-        "http://blackmesa-controlplane:8081/api/participant/"
+        "http://cognitus-biotech-participant-portal-service:80/",
+        "http://cognitus-biotech-controlplane:8181/api/management/",
+        "http://cognitus-biotech-controlplane:17171/api/catalog/",
+        "http://cognitus-biotech-controlplane:8081/api/participant/"
       ]
 
   extraVolumes:
     - name: templates
       configMap:
-        name: blackmesa-oauth2-proxy-templates
+        name: cognitus-biotech-oauth2-proxy-templates
   extraVolumeMounts:
     - name: templates
       mountPath: "/templates"
@@ -271,31 +271,31 @@ oauth2-proxy:
     path: /
     pathType: Prefix
     hosts:
-      - "connector3.dataspace.blackmesa.org"
+      - "cognitus-ds-connector-1.cognitus-biotech.com"
     tls:
-      - secretName: blackmesa-tls-cert
+      - secretName: cfd7ffa44889b44f53a894d88b11996a3805d6e96e76d16c1f5b57a34a0fa40c76df7d0639cf0bf1d5f6928b23e223fa39c93b69e88fb5a8ae5d91090850fba7
         hosts:
-          - "connector3.dataspace.blackmesa.org"
+          - "55314bf952fff7132b99a8c60f171cdd239ff28aee01b4de6b5b1ffd7afc7a7efcbeebf86ed87fc089b2568ba910c53e4404eb71a3e25ef1a3d45db99f8cbcc7"
 
 participant-portal:
   configMap:
     nodeEnv: "production"
-    viteIconUrl: "/icons/datalife_logo.webp"
+    viteIconUrl: "https://i.ibb.co/HDbvR2LC/LOGO-COGNITUS-SIMBOLO.png"
     viteDataspaceName: "Centro Demostrador DATAlife | CESGA"
     viteEnableAudit: "true"
     viteParisUrl: "https://demostrador-datalife.srv.cesga.es/participant-information-service"
-    viteKeycloakUrl: "https://connector3-kc.dataspace.blackmesa.org"
-    viteKeycloakRealm: "dataspace"
+    viteKeycloakUrl: "2fbecca812ff56c187996fe5c745701643e96f42f192251a2f9ea0f0900e7fc56e02c693c99da936ee4c00084749c3634e2a9e41ae71628e5d72ea1cea29c7ac"
+    viteKeycloakRealm: "32b3b81e5a6dd8cad29f0cd8746a835c3316cde4a8389cd6c45c4d029e250f183dc6b711d800c95ec2139e703deef5f01e95557d0f68e4a8f5c47455de7a9271"
     viteKeycloakAuthClientId: "edc-frontend"
-    viteEdcConnectorName: "blackmesa"
-    viteEdcConnectorBaseUrl: "https://connector3.dataspace.blackmesa.org/"
+    viteEdcConnectorName: "cognitus-biotech"
+    viteEdcConnectorBaseUrl: "https://cognitus-ds-connector-1.cognitus-biotech.com/"
     viteEdcConnectorCatalogUrl: "/api/catalog"
     viteEdcConnectorManagementUrl: "/api/management"
     viteEdcConnectorParticipantUrl: "/api/participant"
-    viteEdcConnectorIdentityUrl: "https://connector3.dataspace.blackmesa.org/identityhub/identity/api/identity"
-    viteEdcConnectorPublicUrl: "https://connector3.dataspace.blackmesa.org/dataplane/public/api/public"
-    viteEdcConnectorAuthUrl: "https://connector3.dataspace.blackmesa.org/"
-    viteEdcConnectorId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
+    viteEdcConnectorIdentityUrl: "https://cognitus-ds-connector-1.cognitus-biotech.com/identityhub/identity/api/identity"
+    viteEdcConnectorPublicUrl: "https://cognitus-ds-connector-1.cognitus-biotech.com/dataplane/public/api/public"
+    viteEdcConnectorAuthUrl: "https://cognitus-ds-connector-1.cognitus-biotech.com/"
+    viteEdcConnectorId: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
     viteConnectorCheckInterval: "300000"
     viteConnectorTimeout: "15000"
     dev: "true"
@@ -303,50 +303,50 @@ participant-portal:
 seeding:
   enabled: true
   participant:
-    url: "https://connector3.dataspace.blackmesa.org"
-    name: blackmesa
-    did: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
-    didB64: "ZGlkOndlYjpjb25uZWN0b3IzLmRhdGFzcGFjZS5ibGFja21lc2Eub3JnOmlkZW50aXR5aHViOmRpZA=="
-    keyId: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
-    privateKeyAlias: "did:web:connector3.dataspace.blackmesa.org:identityhub:did#key-1"
+    url: "https://cognitus-ds-connector-1.cognitus-biotech.com"
+    name: e744c3a6c25556be785f13cdff5950d80c85bf42d26f407ac16ef3605b5c03858933a165a2357da0f25e38ed41a020768aba30bfd9c8712c1a11e3b058cb3111
+    did: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
+    didB64: "ZGlkOndlYjpjb2duaXR1cy1kcy1jb25uZWN0b3ItMS5jb2duaXR1cy1iaW90ZWNoLmNvbTppZGVudGl0eWh1YjpkaWQ="
+    keyId: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
+    privateKeyAlias: "50026986b7cead3e7d0fe960027d6ad9bd9350d0cbcf6055dadee466bb14cce53dba6b465eaa6fb81fc62f4aacbc2fd2d3395ce6679050db7eed7f36db893ffa"
 
   credentialIssuer:
     did: "did:web:demostrador-datalife.srv.cesga.es:dataspace-issuer:did-publisher"
-    pid: "credential-request-blackmesa-1"
+    pid: "80e70ff18d95d642217475f180686ee21d27326f97b67bac3cf450aca83ca7317ff877b869475ebe88c1a726691351e23f8c8cf293e1d7eb133f6b24e95567d1"
 
   controlplane:
     service:
       observability:
-        name: blackmesa-controlplane
+        name: cognitus-biotech-controlplane
         port: 8182
       management:
-        name: blackmesa-controlplane
+        name: cognitus-biotech-controlplane
         port: 8181
 
   identityhub:
     service:
       observability:
-        name: blackmesa-identityhub
+        name: cognitus-biotech-identityhub
         port: 8182
       identity:
-        name: blackmesa-identityhub
+        name: cognitus-biotech-identityhub
         port: 15151
 
   vault:
-    url: http://blackmesa-vault-0.blackmesa-vault-internal:8200
-    secret: "blackmesa-vault-secret"
+    url: 50b963877acecbd3bfa3e1b494c2a1c3c4f82a39bff888edbcb654d401e2a1ad49ab5bd6636510f0c433e49e0e770804176d8c10eae17b40202a8bb827ebf04f
+    secret: "3c54315d776a82f0e38b192d8f1caa69d68063e6940f65c33df87f0d21d4469cb15b78d03ba5ff81f38339e3c48bde91308b52efcce6f9d21776373f038c1f64"
 
   serviceEndpoints:
     credentials:
-      id: blackmesa-credentialservice-1
-      host: "connector3.dataspace.blackmesa.org/identityhub/credentials"
-      name: blackmesa-identityhub
+      id: cognitus-biotech-credentialservice-1
+      host: "a89e3195cc8fa34ab8412c164d52d3675448c27923a197d5dd1e34809ec97215f8df2a971de6c40942ce56402d6df3e58bed7d4c70821787c0e3553dcc8ec8cf"
+      name: cognitus-biotech-identityhub
       port: 13131
-      didB64: "ZGlkOndlYjpjb25uZWN0b3IzLmRhdGFzcGFjZS5ibGFja21lc2Eub3JnOmlkZW50aXR5aHViOmRpZA=="
+      didB64: "ZGlkOndlYjpjb2duaXR1cy1kcy1jb25uZWN0b3ItMS5jb2duaXR1cy1iaW90ZWNoLmNvbTppZGVudGl0eWh1YjpkaWQ="
     controlplane:
-      id: blackmesa-dsp
-      host: "connector3.dataspace.blackmesa.org/controlplane/dsp"
-      name: blackmesa-controlplane
+      id: cognitus-biotech-dsp
+      host: "150490e837123f6ce54509b05ea5d2243aed5045d192e63cf6810a19673c7716c14448445f1f8c25e9f71009992464a83c63fed2ed9e16c53aa2d676af8801e0"
+      name: cognitus-biotech-controlplane
       port: 8282
 
   policies:
@@ -354,21 +354,21 @@ seeding:
     - file: files/policies/shared-with-dsga.json
 
   apiKeys:
-    management: "YmxhY2ttZXNhLXBhc3N3b3Jk"
-    identityhub: "c3VwZXItdXNlcg==.c3VwZXItYmxhY2ttZXNhLWtleQ=="
+    management: "a969f81ea936ac76f014c36f7e934fd02275aac904bd94ff2e98668a37f1b77b71797dfce69a5146a84f9a4f5372fd2ca70f15f1ef53d395bbaebd373e135f48"
+    identityhub: "0a5eca9f1fcdb9323a2270dae97f588dae5f068c1adfe9f312477dec0307ba717c0d3fd21f69e160bf09b495c631df38f1d81b198b88bb875eef0e22b5cbf251"
 
-  keycloakUrl: "https://connector3-kc.dataspace.blackmesa.org"
-  targetRealm: "dataspace"
-  postLogoutRedirectUrl: "/oauth2/sign_out?rd=https%3A%2F%2Fconnector3-kc.dataspace.blackmesa.org%2Frealms%2Fdataspace%2Fprotocol%2Fopenid-connect%2Flogout%3Fpost_logout_redirect_uri%3Dhttps%3A%2F%2Fconnector3.dataspace.blackmesa.org%2F%26client_id%3Dblackmesa-proxy"
+  keycloakUrl: "2fbecca812ff56c187996fe5c745701643e96f42f192251a2f9ea0f0900e7fc56e02c693c99da936ee4c00084749c3634e2a9e41ae71628e5d72ea1cea29c7ac"
+  targetRealm: "32b3b81e5a6dd8cad29f0cd8746a835c3316cde4a8389cd6c45c4d029e250f183dc6b711d800c95ec2139e703deef5f01e95557d0f68e4a8f5c47455de7a9271"
+  postLogoutRedirectUrl: "43f89aa666b9def8f949b375af51f970818054dc569b6fc53cab35211083657292c2dc84eab1e9f0a38c3971f726cf147193a6b883d10b14667217b69dd313e4"
   auth:
-    adminUsername: "admin"
-    adminPassword: "admin"
+    adminUsername: "c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd472634dfac71cd34ebc35d16ab7fb8a90c81f975113d6c7538dc69dd8de9077ec"
+    adminPassword: "3b720bce5b7db021725e62589969b5e47f1195ac22a07c56d9193a450325c7854779893ec2e015c5245a54905114f1eade156e963757a5042d2dc0973aa59c77"
 
   client:
-    clientId: "blackmesa-proxy"
-    publicUrl: "https://connector3.dataspace.blackmesa.org"
-    secret: "8r5itDLe3aAqHUULPPpFuwIxT1hCvwiF"
-    did: "did:web:connector3.dataspace.blackmesa.org:identityhub:did"
+    clientId: "cognitus-biotech-proxy"
+    publicUrl: "https://cognitus-ds-connector-1.cognitus-biotech.com"
+    secret: "169f46fed864b332885c02d5e12eec361f5f16a550cd97d021d3aa4c53b68a6b83011a35107861b93cf0505bd068f4fc731ecd3db4002520212621498179c545"
+    did: "did:web:cognitus-ds-connector-1.cognitus-biotech.com:identityhub:did"
   defaultUser:
     create: true
-    password: "#ax13$fAxS$a8_"
+    password: "3372033673456574c7f1c7b224391aeaebd8f06299ef51bcf3aa8fbf975ed17d4032aa2a7a6630d61f6b4cc0e2cf9524efd6029d52c1959073ef56b145e2c76c"
