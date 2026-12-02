@@ -18,17 +18,17 @@ This script allows you to identify when an error occurred in the “Control Plan
 Two versions are attached:
 
 - English version (edc_monitor_en.py)
-    [edc_monitor_en.py](https://github.com/user-attachments/files/27781791/edc_monitor_en.py)
+    [edc_monitor_en.py](https://github.com/cognitus-biotech-sl/avatar-silver-aidg-conector-edc-cognitus/blob/main/edc_monitor/edc_monitor_en.py)
 
 - Spanish version (edc_monitor_es.py)
-    [edc_monitor_es.py](https://github.com/user-attachments/files/27781802/edc_monitor_es.py)
+    [edc_monitor_es.py](https://github.com/cognitus-biotech-sl/avatar-silver-aidg-conector-edc-cognitus/blob/main/edc_monitor/edc_monitor_es.py)
 
 ### GNU GENERAL PUBLIC LICENSE
-[license_GNU_GPL.txt](https://github.com/user-attachments/files/27781813/license_GNU_GPL.txt)
+[license_GNU_GPL.txt](https://github.com/cognitus-biotech-sl/avatar-silver-aidg-conector-edc-cognitus/blob/main/edc_monitor/license_GNU_GPL.txt)
 
 ### Example of an SMTP configuration file.
 File template with environment variables for configuring the email alert service (SMTP).
-[env.txt](https://github.com/user-attachments/files/27781997/env.txt)
+[env.txt](https://github.com/cognitus-biotech-sl/avatar-silver-aidg-conector-edc-cognitus/blob/main/edc_monitor/env.txt)
 
 ## Configuring Crontab for periodic execution of the script
 To schedule the script to run automatically at a specific time and date using Cron, follow these steps:
